@@ -6,7 +6,7 @@
 
 ## Hey there, I'm Matan! 👋🏼  
 
-I’m a **Lead Developer** with deep **full-stack expertise** and a passion for **building scalable web applications** and **innovative solutions**. As a **UI/UX visionary** and **business owner**, I constantly push boundaries to deliver **modern web experiences**.
+I’m a **Lead Developer** with deep **full-stack expertise** and a passion for **building scalable web applications** and **innovative solutions**. I love tech, and I share both **what I know** and **what I can do**, with an eye for **UI/UX** and **modern web experiences**.
 
 With a strong focus on *Agile leadership*, I thrive in dynamic environments, driving teams to craft seamless user experiences. I merge *technical expertise* with *creative vision*, ensuring that every application I develop is both **visually stunning** and **functionally robust**.  
 
